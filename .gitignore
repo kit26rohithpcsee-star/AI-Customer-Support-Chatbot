@@ -1,0 +1,8 @@
+# Compiled program
+chatbot
+chatbot.exe
+*.o
+
+# IDE / editor files
+.vscode/
+.idea/
